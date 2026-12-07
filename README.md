@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-inline-chart.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-inline-chart.webp?v=1" /></a>
 </p>
 
 <h4 align="center">easily add a chart in filamentPHP table column.</h4>
